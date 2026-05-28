@@ -1,0 +1,13 @@
+# Go
+bin/
+vendor/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# env
+.env
